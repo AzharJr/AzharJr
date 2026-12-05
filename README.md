@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>Learning web development and APIs by building small projects. Most of my repos are for educational purposes.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
